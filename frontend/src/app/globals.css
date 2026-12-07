@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Roboto', sans-serif;
+  --font-serif: 'Roboto', sans-serif;
+  --font-roboto: 'Roboto', sans-serif;
+}
+
+:root {
+  --font-sans: 'Roboto', sans-serif;
+  --font-roboto: 'Roboto', sans-serif;
+  --primary-navy: #0e2a47;
+  --primary-navy-dark: #081a2e;
+  --accent-orange: #0c3974;
+  --accent-orange-hover: #08264d;
+  --accent-blue: #1d4ed8;
+  --bg-light: #f8fafc;
+}
+
+html,
+body,
+input,
+button,
+select,
+textarea {
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #ffffff;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.font-roboto,
+.font-sans,
+.font-serif,
+.font-serif-title {
+  font-family: 'Roboto', sans-serif !important;
+}
+
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
+
+.font-script {
+  font-family: 'Dancing Script', 'Caveat', cursive;
+}
+
+/* Custom Design Touches */
+.active-nav-link {
+  position: relative;
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+.active-nav-link::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #1d4ed8;
+  border-radius: 0 0 2px 2px;
+}
+
+.shadow-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.shadow-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 30px -10px rgba(14, 42, 71, 0.12);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Responsive Touch Adjustments */
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* Prevent Next.js development portal from intercepting mouse clicks in Safari */
+nextjs-portal {
+  pointer-events: none !important;
+}
+
+

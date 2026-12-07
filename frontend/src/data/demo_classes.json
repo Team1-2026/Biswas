@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "title": "test",
+    "course": "CA",
+    "subject": "sub",
+    "faculty_name": "mac",
+    "video_url": "https://www.youtube.com/watch?v=wDchsz8nmbo&t=12s",
+    "description": "shards dsfds",
+    "order": 1,
+    "is_active": true,
+    "created_at": "2026-11-24T17:47:05.895Z",
+    "updated_at": "2026-11-24T17:47:05.895Z"
+  },
+  {
+    "id": 2,
+    "title": "sdfsd",
+    "course": "CMA",
+    "subject": "dsfd",
+    "faculty_name": "dsfsd",
+    "video_url": "https://www.youtube.com/watch?v=wDchsz8nmbo&t=12s",
+    "description": "sdfsd",
+    "order": 1,
+    "is_active": true,
+    "created_at": "2026-11-24T17:47:53.160Z",
+    "updated_at": "2026-11-24T17:47:53.160Z"
+  },
+  {
+    "id": 4,
+    "title": "General Orientation",
+    "course": "General",
+    "subject": "ads fads",
+    "faculty_name": "sadfdsfa",
+    "video_url": "https://www.youtube.com/watch?v=wDchsz8nmbo&t=12s",
+    "description": "dfdsf",
+    "order": 1,
+    "is_active": true,
+    "created_at": "2026-11-24T17:48:35.576Z",
+    "updated_at": "2026-11-24T18:08:57.008Z"
+  }
+]
