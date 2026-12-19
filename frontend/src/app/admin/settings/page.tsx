@@ -6,7 +6,7 @@ import { fetchAdminSettings, updateAdminSettingsApi, fetchCourses, updateCourseA
 
 export default function AdminSettingsPage() {
   const [settings, setSettings] = useState<Record<string, string>>({
-    badge_text: 'ADMISSIONS OPEN 2026',
+    badge_text: 'ADMISSIONS OPEN 2027',
     hero_title: 'Build A Brighter Tomorrow.',
     hero_subtitle: 'Expert coaching for CA, CMA and B.Com with a strong foundation, experienced faculty and a track record of success.',
     phone_number: '+91 99479 15836',

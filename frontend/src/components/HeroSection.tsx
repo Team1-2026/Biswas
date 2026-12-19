@@ -12,7 +12,7 @@ interface HeroSectionProps {
 }
 
 export default function HeroSection({
-  badgeText = "ADMISSIONS OPEN 2026",
+  badgeText = "ADMISSIONS OPEN 2027",
   title = "Build A Brighter Tomorrow.",
   subtitle = "Excellent Coaching by Chartered Accountants and Cost Accountants for CA & CMA. Authorised Study Centre of ICMAI, Kottayam Chapter.",
   onExploreClick,

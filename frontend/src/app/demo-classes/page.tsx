@@ -313,7 +313,7 @@ export default function DemoClassesPage() {
         <section className="py-14 sm:py-20 bg-gradient-to-br from-[#0c3974] to-[#081d33] text-white">
           <div className="max-w-4xl mx-auto px-4 text-center space-y-6">
             <span className="inline-block px-3 py-1 rounded-full bg-white/10 text-amber-300 text-xs font-bold uppercase tracking-wider">
-              Admissions Open 2026
+              Admissions Open 2027
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight">
               Ready to Join Biswas Institute?

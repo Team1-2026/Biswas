@@ -486,7 +486,7 @@ class DatabaseSeeder extends Seeder
 
         // Seed Settings from biswaseducation.com
         $settings = [
-            ['key' => 'badge_text', 'value' => 'ADMISSIONS OPEN 2026', 'label' => 'Hero Badge Text', 'group' => 'hero'],
+            ['key' => 'badge_text', 'value' => 'ADMISSIONS OPEN 2027', 'label' => 'Hero Badge Text', 'group' => 'hero'],
             ['key' => 'hero_title', 'value' => 'Build A Brighter Tomorrow.', 'label' => 'Hero Title', 'group' => 'hero'],
             ['key' => 'hero_subtitle', 'value' => 'Excellent Coaching by Chartered Accountants and Cost Accountants for CA & CMA. Authorised Study Centre of ICMAI, Kottayam Chapter.', 'label' => 'Hero Subtitle', 'group' => 'hero'],
             ['key' => 'phone_number', 'value' => '+91 9947915836', 'label' => 'Call Us Phone', 'group' => 'contact'],
