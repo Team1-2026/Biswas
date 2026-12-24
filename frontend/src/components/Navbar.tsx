@@ -29,6 +29,7 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps) {
   const isGallery = pathname.startsWith('/gallery') || pathname.startsWith('/event-gallery');
   const isAbout = pathname.startsWith('/about-us') || pathname.startsWith('/about-biswas');
   const isContact = pathname.startsWith('/contact-us') || pathname.startsWith('/contact');
+  const isBlog = pathname.startsWith('/blog');
   const isDemoClasses = pathname.startsWith('/demo-classes');
   const isAdmin = pathname.startsWith('/admin');
 
@@ -173,6 +174,16 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps) {
               }`}
             >
               Gallery
+            </Link>
+            <Link
+              href="/blog"
+              className={`py-6 px-1.5 xl:px-2 transition-colors cursor-pointer ${
+                isBlog
+                  ? 'active-nav-link text-[#1d4ed8] font-bold'
+                  : 'text-slate-700 hover:text-[#1d4ed8]'
+              }`}
+            >
+              Blog
             </Link>
             <Link
               href="/about-us"
@@ -339,6 +350,16 @@ export default function Navbar({ onOpenEnquiry }: NavbarProps) {
             }`}
           >
             Gallery
+          </Link>
+
+          <Link
+            href="/blog"
+            onClick={() => setMobileMenuOpen(false)}
+            className={`block py-2 text-sm border-b border-slate-100 transition-colors ${
+              isBlog ? 'text-[#1d4ed8] font-bold' : 'text-slate-700 font-semibold hover:text-[#1d4ed8]'
+            }`}
+          >
+            Blog
           </Link>
 
           <Link

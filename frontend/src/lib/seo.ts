@@ -137,4 +137,11 @@ export const PAGE_SEO = {
     absoluteTitle: true,
     keywords: ['Biswas Gallery'],
   },
+  blog: {
+    title: 'Blog - CA & CMA Exam Tips, Study Guides & Career Advice',
+    description:
+      'Exam tips, study strategies, course guides and career advice for CA, CMA and B.Com students from the Biswas Institute faculty.',
+    path: '/blog',
+    keywords: ['Biswas blog', 'CA exam tips', 'CMA exam tips', 'CA study guide'],
+  },
 } satisfies Record<string, PageSeo>;
